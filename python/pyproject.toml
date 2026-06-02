@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "starlink-telemetry-analysis"
+version = "0.1.0"
+description = "Satellite telemetry ingestion, statistical analysis, and PyTorch anomaly modeling."
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "psycopg[binary]>=3.2",
+  "python-dotenv>=1.0",
+  "scipy>=1.13",
+  "torch>=2.3"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["telemetry_platform*"]

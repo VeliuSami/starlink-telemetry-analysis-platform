@@ -1,0 +1,29 @@
+.DS_Store
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+models/*.pt
+
+# .NET
+bin/
+obj/
+TestResults/
+
+# Node
+node_modules/
+frontend/dist/
+.npm-cache/
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
